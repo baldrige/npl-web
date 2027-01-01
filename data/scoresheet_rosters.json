@@ -1,7 +1,7 @@
 {
   "year": 2026,
   "round": 1,
-  "fetchedAt": "2026-12-31T15:53:09.806Z",
+  "fetchedAt": "2027-01-01T16:13:58.853Z",
   "teams": [
     "Bret Sayre / Harry Pavlidis",
     "Lukas Vlahos",
@@ -1339,17 +1339,6 @@
       "age": 28
     },
     {
-      "ssTeam": "Adam Halpin / Ben Neblock",
-      "pin": 267,
-      "ssbb": 267,
-      "mlbam": 608032,
-      "firstName": "Carlos",
-      "lastName": "Estevez",
-      "pos": "SR",
-      "h": "R",
-      "age": 33
-    },
-    {
       "ssTeam": "Wes French/Kiri Oler/Dave Wolfmeyer",
       "pin": 268,
       "ssbb": 268,
@@ -1469,17 +1458,6 @@
       "pos": "SR",
       "h": "L",
       "age": 32
-    },
-    {
-      "ssTeam": "Adam Halpin / Ben Neblock",
-      "pin": 284,
-      "ssbb": 284,
-      "mlbam": 623437,
-      "firstName": "Justin",
-      "lastName": "Topa",
-      "pos": "SR",
-      "h": "R",
-      "age": 35
     },
     {
       "ssTeam": "Adam Halpin / Ben Neblock",
@@ -4507,17 +4485,6 @@
       "age": 24
     },
     {
-      "ssTeam": "Adam Halpin / Ben Neblock",
-      "pin": 1108,
-      "ssbb": 1108,
-      "mlbam": 687223,
-      "firstName": "Carson",
-      "lastName": "Palmquist",
-      "pos": "P",
-      "h": "L",
-      "age": 25
-    },
-    {
       "ssTeam": "Jeffrey Bona",
       "pin": 1109,
       "ssbb": 1109,
@@ -5967,17 +5934,6 @@
       "lastName": "Polanco",
       "pos": "2B",
       "h": "B",
-      "age": 32
-    },
-    {
-      "ssTeam": "Adam Halpin / Ben Neblock",
-      "pin": 1468,
-      "ssbb": 1468,
-      "mlbam": 630105,
-      "firstName": "Jake",
-      "lastName": "Cronenworth",
-      "pos": "2B",
-      "h": "L",
       "age": 32
     },
     {
@@ -7969,17 +7925,6 @@
       "pos": "OF",
       "h": "R",
       "age": 24
-    },
-    {
-      "ssTeam": "Adam Halpin / Ben Neblock",
-      "pin": 5168,
-      "ssbb": 5168,
-      "mlbam": 675916,
-      "firstName": "James",
-      "lastName": "Karinchak",
-      "pos": "SR",
-      "h": "R",
-      "age": 30
     },
     {
       "ssTeam": "Tommy Bennett / Jason Horwitz",
